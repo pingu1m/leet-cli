@@ -1,0 +1,14 @@
+def solution(nums):
+    """
+    LeetCode problem {{number}}
+    TODO: Add problem description
+    """
+    # TODO: Implement solution
+    return []
+
+def test_solution():
+    # Example test cases
+    assert solution([]) == []  # Add example input and expected output
+    
+    # Additional test cases
+    print(f"LeetCode {{number}} solution: {solution([])}")

@@ -1,0 +1,26 @@
+// LeetCode {{number}}
+
+struct Solution;
+
+impl Solution {
+    pub fn solve() -> i32 {
+        // TODO: Implement solution
+        0
+    }
+}
+
+fn main() {
+    let result = Solution::solve();
+    println!("Solution for LeetCode {{number}}: {}", result);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_examples() {
+        // TODO: Add example test cases
+        assert_eq!(Solution::solve(), 0);
+    }
+}

@@ -1,0 +1,24 @@
+[project]
+name = "leetcode"
+version = "0.1.0"
+description = "LeetCode problem solutions in Python"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pytest-clarity>=1.0.1",
+  "pytest-icdiff>=0.9",
+  "pytest-sugar>=1.0.0",
+  "pytest-watcher>=0.4.3",
+  "pytest>=8.3.3",
+]
+
+[tool.pytest.ini_options]
+python_files = ["lc_*.py"]
+addopts = "-v --capture=no -s --color=yes --showlocals"
+testpaths = ["."]
+
+[tool.pytest-watcher]
+now = true
+clear = true
+delay = 0.2
+patterns = ["*.py"]
